@@ -1,0 +1,108 @@
+.style.css
+{
+ margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: poppins,sans-serif;
+   
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('https://cushing-malloy.com/wp-content/uploads/2019/09/17-Ways-To-Find-Good-Books-To-Read.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+header{
+  position: fixed;
+    top:0;
+    left: 0%;
+    width: 90%;
+    padding: 20px 100px;
+    background:red;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    z-index: 99%;
+
+}
+.logo{
+    font-size: 2em;
+    color: aliceblue;
+    user-select: none;
+
+}
+.Navigation a {
+      position:relative;
+    font-size: 1.1em;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+}
+.Navigation a::after {
+    content: '';
+    position: absolute;
+    left: 0%;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 7px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .5s
+;
+}
+.Navigation a:hover::after {
+    transform-origin: left;
+    transform:scaleX(1);
+}
+}
+    
+.Navigation.btnlogin-popup {
+    width: 130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid white;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: aliceblue;
+    font-weight: 500;
+    margin-left: 40px;
+    
+}
+.wrapper {
+    position: relative;
+    width: 400px;
+    height: 440px;
+    background: transparent;
+    border: 2px black (225,225,225,.5);
+    border-radius: 20px;
+    box-shadow: 0 0 30px black(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper .from-box {
+    width: 100%;
+    padding: 40px;
+}
+.from-box h2 {
+    font-size: 2em;
+    color:#162938 ;
+    text-align: center;
+}
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-bottom: 1px solid #162938;
+    margin: 50px 0;
+}
+
